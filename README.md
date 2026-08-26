@@ -1,4 +1,4 @@
-This is the [assistant-ui](https://github.com/Yonom/assistant-ui) starter project.
+This is Gyaan Baba, an AI chat assistant powered by Gemini.
 
 ## Getting Started
 
